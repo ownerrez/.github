@@ -15,7 +15,6 @@ type: Feature
 
 
 ## Tasks
-- [ ] Sanity check the size estimate on this card (comment if it seems off)
 - [ ] ?
 
 ### Finalize Card
